@@ -3,6 +3,7 @@
 # Usage: favbet.py 
 # https://www.favbet.com/en/bets/#tour=17745&event=4198442
 
+import utils.session
 import json
 import os
 import re
